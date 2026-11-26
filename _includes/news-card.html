@@ -46,7 +46,9 @@
 {%- else -%}
   {%- assign target = post.url | prepend: site.baseurl -%}
 {%- endif -%}
-{%- if target contains 'arxiv' -%}
+{%- if post.cta -%}
+  {%- assign cta = post.cta -%}
+{%- elsif target contains 'arxiv' -%}
   {%- assign cta = 'Read on arXiv' -%}
 {%- elsif kind == 'Commentary' -%}
   {%- assign cta = 'Read the Comment' -%}
