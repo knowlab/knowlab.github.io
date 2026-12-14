@@ -9,9 +9,9 @@ paper_url: https://doi.org/10.1038/s41598-026-70531-4
 authors: Gu et al.
 venue: "Scientific Reports, 2026"
 news: rd-ethinicity-medrxiv
-image: img/news/rd-ethnicity-2026.png
+image: img/news/rd-ethnicity-sci-rep.png
 byline: by the KnowLab team
-date: 2026-01-16
+date: 2026-10-18
 ---
 ## The question
 

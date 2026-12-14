@@ -1,4 +1,5 @@
 ---
+published: false
 layout: kl
 title: 博士生招生｜南京大学计算机学院 × KnowLab（2027 年入学）
 permalink: /phd-nju-2027/

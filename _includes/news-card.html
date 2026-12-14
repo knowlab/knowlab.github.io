@@ -64,7 +64,7 @@
 {%- assign pslug = post.slug | downcase -%}
 {%- for st in site.stories -%}
   {%- assign nslug = st.news | downcase -%}
-  {%- if nslug == pslug -%}{%- assign story_url = st.url | prepend: site.baseurl -%}{%- assign story_audio = st.audio -%}{%- assign story_audio_min = st.audio_minutes -%}{%- assign story_title = st.title -%}{%- endif -%}
+  {%- if nslug == pslug -%}{%- assign story_url = st.url | prepend: site.baseurl -%}{%- assign story_audio = st.audio | default: '' -%}{%- assign story_audio_min = st.audio_minutes | default: '' -%}{%- assign story_title = st.title -%}{%- endif -%}
 {%- endfor -%}
 {%- assign ri = post.related_image -%}
 {%- assign ri0 = ri | slice: 0 -%}
